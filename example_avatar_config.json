@@ -3,114 +3,44 @@
   "name": "Black - My Little Nightmare",
   "parameters": [
     {
-      "name": "NightmareIntensity",
-      "input": {
-        "address": "/avatar/parameters/NightmareIntensity",
-        "type": "Float"
-      },
-      "output": {
-        "address": "/avatar/parameters/NightmareIntensity",
-        "type": "Float"
-      }
+      "name": "Signal",
+      "input": { "address": "/avatar/parameters/Signal", "type": "Bool" },
+      "output": { "address": "/avatar/parameters/Signal", "type": "Bool" }
     },
     {
-      "name": "EyeGlow",
-      "input": {
-        "address": "/avatar/parameters/EyeGlow",
-        "type": "Float"
-      },
-      "output": {
-        "address": "/avatar/parameters/EyeGlow",
-        "type": "Float"
-      }
-    },
-    {
-      "name": "SignalActive",
-      "input": {
-        "address": "/avatar/parameters/SignalActive",
-        "type": "Bool"
-      },
-      "output": {
-        "address": "/avatar/parameters/SignalActive",
-        "type": "Bool"
-      }
+      "name": "Actif",
+      "input": { "address": "/avatar/parameters/Actif", "type": "Bool" },
+      "output": { "address": "/avatar/parameters/Actif", "type": "Bool" }
     },
     {
       "name": "Observe",
-      "input": {
-        "address": "/avatar/parameters/Observe",
-        "type": "Bool"
-      },
-      "output": {
-        "address": "/avatar/parameters/Observe",
-        "type": "Bool"
-      }
+      "input": { "address": "/avatar/parameters/Observe", "type": "Bool" },
+      "output": { "address": "/avatar/parameters/Observe", "type": "Bool" }
     },
     {
-      "name": "DreamEntity",
-      "input": {
-        "address": "/avatar/parameters/DreamEntity",
-        "type": "Bool"
-      },
-      "output": {
-        "address": "/avatar/parameters/DreamEntity",
-        "type": "Bool"
-      }
+      "name": "Yeux",
+      "input": { "address": "/avatar/parameters/Yeux", "type": "Float" },
+      "output": { "address": "/avatar/parameters/Yeux", "type": "Float" }
     },
     {
-      "name": "ShadowPresence",
-      "input": {
-        "address": "/avatar/parameters/ShadowPresence",
-        "type": "Float"
-      },
-      "output": {
-        "address": "/avatar/parameters/ShadowPresence",
-        "type": "Float"
-      }
+      "name": "Cauchemar",
+      "input": { "address": "/avatar/parameters/Cauchemar", "type": "Float" },
+      "output": { "address": "/avatar/parameters/Cauchemar", "type": "Float" }
     },
     {
       "name": "Faille",
-      "input": {
-        "address": "/avatar/parameters/Faille",
-        "type": "Float"
-      },
-      "output": {
-        "address": "/avatar/parameters/Faille",
-        "type": "Float"
-      }
+      "input": { "address": "/avatar/parameters/Faille", "type": "Float" },
+      "output": { "address": "/avatar/parameters/Faille", "type": "Float" }
     },
     {
-      "name": "ArchiveMode",
-      "input": {
-        "address": "/avatar/parameters/ArchiveMode",
-        "type": "Int"
-      },
-      "output": {
-        "address": "/avatar/parameters/ArchiveMode",
-        "type": "Int"
-      }
+      "name": "Dossier",
+      "input": { "address": "/avatar/parameters/Dossier", "type": "Int" },
+      "output": { "address": "/avatar/parameters/Dossier", "type": "Int" }
     },
     {
-      "name": "RedBow",
-      "input": {
-        "address": "/avatar/parameters/RedBow",
-        "type": "Bool"
-      },
-      "output": {
-        "address": "/avatar/parameters/RedBow",
-        "type": "Bool"
-      }
-    },
-    {
-      "name": "VRCEmote",
-      "input": {
-        "address": "/avatar/parameters/VRCEmote",
-        "type": "Int"
-      },
-      "output": {
-        "address": "/avatar/parameters/VRCEmote",
-        "type": "Int"
-      }
+      "name": "Noeud",
+      "input": { "address": "/avatar/parameters/Noeud", "type": "Bool" },
+      "output": { "address": "/avatar/parameters/Noeud", "type": "Bool" }
     }
   ]
 }
