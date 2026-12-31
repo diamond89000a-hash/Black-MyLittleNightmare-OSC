@@ -1,0 +1,116 @@
+{
+  "id": "avtr_XXXXXXXX-XXXX-XXXX-XXXX-XXXXXXXXXXXX",
+  "name": "Black - My Little Nightmare",
+  "parameters": [
+    {
+      "name": "NightmareIntensity",
+      "input": {
+        "address": "/avatar/parameters/NightmareIntensity",
+        "type": "Float"
+      },
+      "output": {
+        "address": "/avatar/parameters/NightmareIntensity",
+        "type": "Float"
+      }
+    },
+    {
+      "name": "EyeGlow",
+      "input": {
+        "address": "/avatar/parameters/EyeGlow",
+        "type": "Float"
+      },
+      "output": {
+        "address": "/avatar/parameters/EyeGlow",
+        "type": "Float"
+      }
+    },
+    {
+      "name": "SignalActive",
+      "input": {
+        "address": "/avatar/parameters/SignalActive",
+        "type": "Bool"
+      },
+      "output": {
+        "address": "/avatar/parameters/SignalActive",
+        "type": "Bool"
+      }
+    },
+    {
+      "name": "Observe",
+      "input": {
+        "address": "/avatar/parameters/Observe",
+        "type": "Bool"
+      },
+      "output": {
+        "address": "/avatar/parameters/Observe",
+        "type": "Bool"
+      }
+    },
+    {
+      "name": "DreamEntity",
+      "input": {
+        "address": "/avatar/parameters/DreamEntity",
+        "type": "Bool"
+      },
+      "output": {
+        "address": "/avatar/parameters/DreamEntity",
+        "type": "Bool"
+      }
+    },
+    {
+      "name": "ShadowPresence",
+      "input": {
+        "address": "/avatar/parameters/ShadowPresence",
+        "type": "Float"
+      },
+      "output": {
+        "address": "/avatar/parameters/ShadowPresence",
+        "type": "Float"
+      }
+    },
+    {
+      "name": "Faille",
+      "input": {
+        "address": "/avatar/parameters/Faille",
+        "type": "Float"
+      },
+      "output": {
+        "address": "/avatar/parameters/Faille",
+        "type": "Float"
+      }
+    },
+    {
+      "name": "ArchiveMode",
+      "input": {
+        "address": "/avatar/parameters/ArchiveMode",
+        "type": "Int"
+      },
+      "output": {
+        "address": "/avatar/parameters/ArchiveMode",
+        "type": "Int"
+      }
+    },
+    {
+      "name": "RedBow",
+      "input": {
+        "address": "/avatar/parameters/RedBow",
+        "type": "Bool"
+      },
+      "output": {
+        "address": "/avatar/parameters/RedBow",
+        "type": "Bool"
+      }
+    },
+    {
+      "name": "VRCEmote",
+      "input": {
+        "address": "/avatar/parameters/VRCEmote",
+        "type": "Int"
+      },
+      "output": {
+        "address": "/avatar/parameters/VRCEmote",
+        "type": "Int"
+      }
+    }
+  ]
+}
