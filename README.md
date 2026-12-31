@@ -1,6 +1,8 @@
-# Black — My Little Nightmare OSC
+# Black — My Little Nightmare OSC (VRChat)
 
-Script Python pour contrôler un avatar VRChat thématique **Black** (dieu des cauchemars) issu de [My Little Nightmare](https://mylittlenm-zzeo4fam.manus.space/).
+**Contrôleur OSC pour VRChat** thématique **Black** (dieu des cauchemars) issu de [My Little Nightmare](https://mylittlenm-zzeo4fam.manus.space/).
+
+Ce script envoie des messages OSC vers **VRChat** pour contrôler les paramètres d'un avatar (yeux rouges, intensité de cauchemar, signal, ombre, etc.).
 
 ---
 
@@ -19,7 +21,44 @@ cd Black-MyLittleNightmare-OSC
 
 ---
 
-## Paramètres supportés
+## Prérequis VRChat
+
+1. Ouvre VRChat
+2. Ouvre le **Action Menu** (bouton menu)
+3. Va dans **OSC** → active **Enabled**
+4. (Optionnel) Tu peux laisser les ports par défaut :
+   - VRChat écoute sur le port **9000**
+   - VRChat envoie sur le port **9001**
+
+---
+
+## Installation du script
+
+```bash
+pip install -r requirements.txt
+# ou simplement :
+pip install python-osc
+```
+
+## Utilisation
+
+```bash
+python black_osc.py
+```
+
+Le script se connecte automatiquement à `127.0.0.1:9000` (VRChat en local).
+
+### Options
+
+```bash
+python black_osc.py --ip 127.0.0.1 --port 9000
+```
+
+---
+
+## Paramètres OSC (Avatar Parameters)
+
+Ces paramètres doivent exister dans ton avatar VRChat (Animator + VRC Avatar Descriptor) :
 
 | Paramètre | Type | Description |
 |-----------|------|-------------|
@@ -33,41 +72,28 @@ cd Black-MyLittleNightmare-OSC
 | `ArchiveMode` | Int | 0=normal, 1=dossier, 2=transmission... |
 | `RedBow` | Bool | Nœud papillon rouge |
 
-## Installation
+---
 
-```bash
-pip install -r requirements.txt
-# ou simplement :
-pip install python-osc
-```
-
-## Utilisation
-
-1. Active OSC dans VRChat (Action Menu → OSC → Enabled)
-2. Lance le script :
-
-```bash
-python black_osc.py
-```
-
-### Options
-
-```bash
-python black_osc.py --ip 127.0.0.1 --port 9000
-```
-
-## Séquences disponibles
+## Séquences disponibles dans le script
 
 - **Apparition** : montée progressive (Signal → yeux → ombre → intensité)
 - **Disparition** : retour au silence
 - **Cauchemar** : montée complète en intensité
 
-## Fichier de config OSC avatar
+---
 
-Un exemple de fichier JSON est fourni dans `example_avatar_config.json`.
+## Fichier de configuration OSC avatar (optionnel)
 
-Place-le dans :  
-`%AppData%\LocalLow\VRChat\VRChat\OSC\{userId}\Avatars\`
+Un exemple est fourni : `example_avatar_config.json`
+
+Emplacement sur Windows :
+```
+%AppData%\LocalLow\VRChat\VRChat\OSC\{ton_user_id}\Avatars\
+```
+
+Remplace le fichier généré automatiquement par VRChat (ou édite-le) avec celui fourni.
+
+---
 
 ## Crédits
 
