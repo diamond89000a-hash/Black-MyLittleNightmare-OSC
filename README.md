@@ -1,6 +1,6 @@
 # Black — My Little Nightmare OSC (VRChat)
 
-Contrôleur OSC pour VRChat inspiré **uniquement** du site [My Little Nightmare](https://mylittlenm-zzeo4fam.manus.space/).
+Contrôleur OSC pour VRChat inspiré du site [My Little Nightmare](https://mylittlenm-zzeo4fam.manus.space/).
 
 > « La nuit a un visage. »
 
@@ -16,55 +16,45 @@ git clone https://github.com/diamond89000a-hash/Black-MyLittleNightmare-OSC.git
 
 ---
 
-## Paramètres (inspirés du site)
+## Deux versions
 
-| Paramètre   | Type  | Origine sur le site              |
-|-------------|-------|----------------------------------|
-| `Signal`    | Bool  | « Ouvrir le Signal »             |
-| `Actif`     | Bool  | « BLACK · ACTIF »                |
-| `Observe`   | Bool  | Mode observation                 |
-| `Yeux`      | Float | Yeux rouges de Black             |
-| `Cauchemar` | Float | Section Cauchemars               |
-| `Faille`    | Float | « une faille s’est ouverte »     |
-| `Dossier`   | Int   | « Entrer dans le Dossier »       |
-| `Noeud`     | Bool  | Nœud papillon rouge              |
+### 1. Version avec interface (recommandée)
 
----
-
-## Installation
+S'ouvre sur une **page sombre** inspirée du site.
 
 ```bash
 pip install python-osc
+python black_osc_gui.py
 ```
 
-## Utilisation
-
-1. Dans VRChat : Action Menu → **OSC** → **Enabled**
-2. Lance le script :
+### 2. Version terminal
 
 ```bash
 python black_osc.py
 ```
 
-### Commandes du menu
+---
 
-- `1` → Ouvrir le Signal
-- `2` → Fermer le Signal (dormant)
-- `3` → Entrer dans le Dossier
-- `4` → Montée Cauchemars
-- `5` → Yeux au maximum
-- `6` → Tout éteindre
+## Paramètres
+
+| Paramètre   | Type  | Inspiration site              |
+|-------------|-------|-------------------------------|
+| `Signal`    | Bool  | « Ouvrir le Signal »          |
+| `Actif`     | Bool  | « BLACK · ACTIF »             |
+| `Observe`   | Bool  | Mode observation              |
+| `Yeux`      | Float | Yeux rouges                   |
+| `Cauchemar` | Float | Section Cauchemars            |
+| `Faille`    | Float | « une faille s’est ouverte »  |
+| `Dossier`   | Int   | « Entrer dans le Dossier »    |
+| `Noeud`     | Bool  | Nœud papillon rouge           |
 
 ---
 
-## Config avatar (optionnel)
+## Utilisation
 
-Fichier fourni : `example_avatar_config.json`
-
-À placer dans :
-```
-%AppData%\LocalLow\VRChat\VRChat\OSC\{userId}\Avatars\
-```
+1. Dans VRChat : **Action Menu → OSC → Enabled**
+2. Lance `black_osc_gui.py`
+3. Utilise les boutons et les sliders
 
 ---
 
