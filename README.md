@@ -2,6 +2,23 @@
 
 Script Python pour contrôler un avatar VRChat thématique **Black** (dieu des cauchemars) issu de [My Little Nightmare](https://mylittlenm-zzeo4fam.manus.space/).
 
+---
+
+## ⬇️ Télécharger
+
+### Téléchargement direct (ZIP)
+
+**[⬇ Télécharger le projet (ZIP)](https://github.com/diamond89000a-hash/Black-MyLittleNightmare-OSC/archive/refs/heads/main.zip)**
+
+### Ou cloner avec Git
+
+```bash
+git clone https://github.com/diamond89000a-hash/Black-MyLittleNightmare-OSC.git
+cd Black-MyLittleNightmare-OSC
+```
+
+---
+
 ## Paramètres supportés
 
 | Paramètre | Type | Description |
@@ -19,6 +36,8 @@ Script Python pour contrôler un avatar VRChat thématique **Black** (dieu des c
 ## Installation
 
 ```bash
+pip install -r requirements.txt
+# ou simplement :
 pip install python-osc
 ```
 
@@ -47,7 +66,7 @@ python black_osc.py --ip 127.0.0.1 --port 9000
 
 Un exemple de fichier JSON est fourni dans `example_avatar_config.json`.
 
-Place-le dans :
+Place-le dans :  
 `%AppData%\LocalLow\VRChat\VRChat\OSC\{userId}\Avatars\`
 
 ## Crédits
